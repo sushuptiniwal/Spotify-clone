@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">🎵 Spotify Clone</div>
+    </nav>
+
+    <div class="container">
+        <div class="song-list">
+            <div class="song-item">
+                <span>1. Song One</span>
+                <button class="play-btn" data-song="songs/song1.mp3">▶</button>
+            </div>
+            <div class="song-item">
+                <span>2. Song Two</span>
+                <button class="play-btn" data-song="songs/song2.mp3">▶</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <audio id="audio-player" controls></audio>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
